@@ -127,7 +127,7 @@
                     <img src="Azentra/CaseStudy.png" alt="Azentra Case Study - Aura Digital Platform" class="case-study__image" />
                     <div class="case-study__buttons">
                         <a href="https://www.figma.com/design/waTTjEvz5ltWxnICbzN6pi/Azentra?node-id=0-1&t=HrCxrRNRBaedApxI-1" target="_blank" rel="noopener noreferrer" class="btn btn--white">Figma Design</a>
-                        <a href="#development" class="btn btn--white">Development</a>
+                        <a href="https://gobiux.github.io/Azentra/" target="_blank" rel="noopener noreferrer" class="btn btn--white">Development</a>
                     </div>
                 </div>
             </div>
@@ -145,5 +145,22 @@
             <p>&copy; 2026 Gobinath. Built with timeless standards &amp; passion. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Real-time Cursor Tracking Crosshairs -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const crossH = document.createElement('div');
+            const crossV = document.createElement('div');
+            crossH.className = 'crosshair-h';
+            crossV.className = 'crosshair-v';
+            document.body.appendChild(crossH);
+            document.body.appendChild(crossV);
+
+            window.addEventListener('mousemove', (e) => {
+                crossH.style.top = `${e.clientY}px`;
+                crossV.style.left = `${e.clientX}px`;
+            });
+        });
+    </script>
 </body>
 </html>

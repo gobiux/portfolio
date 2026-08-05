@@ -31,11 +31,11 @@
                     <li><a href="#expertise" class="header__link">Expertise</a></li>
                     <li><a href="#projects" class="header__link">Selected Work</a></li>
                     <li><a href="#about" class="header__link">About</a></li> <!-- Restored About Link -->
-                    <li><a href="https://drive.google.com/file/d/1KR-Yzyh-sUtuuB5ZRwWzMMoqgv4L5aJZ/view?usp=sharing"
+                    <li><a href="https://drive.google.com/file/d/1LFX7C-HzGSXSnzU_iMalHjmyZQTjuc4Z/view?usp=sharing"
                             target="_blank" class="header__link">Resume</a></li> <!-- Resume PDF direct tab -->
                 </ul>
             </nav>
-            <a href="azentra-casestudy.html" class="header__cta-btn">Get In Touch</a>
+            <a href="#contact" class="header__cta-btn">Get In Touch</a>
         </div>
     </header>
 
@@ -71,7 +71,7 @@
                     <div class="hero__details-right">
                         <div class="hero__actions">
                             <a href="#projects" class="btn btn--primary">Explore Work</a>
-                            <a href="azentra-casestudy.html" class="btn btn--secondary">Let's Talk</a>
+                            <a href="#contact" class="btn btn--secondary">Let's Talk</a>
                         </div>
                     </div>
                 </div>
@@ -339,8 +339,8 @@
                                 class="contact__direct-email">gobinathgobi08@gmail.com</a>
                         </div>
                     </div>
-                    <form class="contact__form" action="https://formspree.io/f/placeholder" method="POST"
-                        onsubmit="event.preventDefault(); alert('Thank you for reaching out! In a real deployment, this form will send an email.');">
+                    <form class="contact__form" action="mailto:gobinathgobi08@gmail.com" method="post"
+                        enctype="text/plain">
                         <div class="form-group">
                             <input type="text" id="name" name="name" class="form-input" placeholder=" " required />
                             <label for="name" class="form-label">Your Name</label>
@@ -447,6 +447,20 @@
             // Ensure the observer also checks the header for top scroll reset
             const headerEl = document.querySelector('.header');
             if (headerEl) observer.observe(headerEl);
+
+            // 3. Contact Form → Mailto (opens email client with a pre-filled message)
+            const contactForm = document.querySelector('.contact__form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const message = document.getElementById('message').value.trim();
+                    const subject = encodeURIComponent(`Portfolio message from ${name}`);
+                    const body = encodeURIComponent(`Hi Gobinath,\n\n${message}\n\n— ${name}\nReply to: ${email}`);
+                    window.location.href = `mailto:gobinathgobi08@gmail.com?subject=${subject}&body=${body}`;
+                });
+            }
         });
     </script>
 </body>

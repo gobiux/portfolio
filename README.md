@@ -12,7 +12,7 @@ The site showcases core design capabilities, two selected projects, the designer
 - **Selected Projects** — full-width project cards for the **Azentra** license management platform and the **Apex** digital luxury wallet
 - **Case study page** — a dedicated deep-dive page for the Azentra project (`azentra-casestudy.html`)
 - **About section** — design philosophy, UI/UX process, design-to-engineering execution, experience metrics, and client logos (Schawk, Nestlé, Danone)
-- **Contact section** — direct email link plus a message form (currently a client-side placeholder wired to Formspree)
+- **Contact section** — direct email link plus a message form that opens your email client with the message pre-filled (`mailto:`)
 - **Interactive extras** — mouse-tracking crosshair lines and real-time scrollspy powered by vanilla JavaScript
 - **Fully responsive** layout with a modern CSS design-token system
 
@@ -82,7 +82,7 @@ The visual identity lives in CSS custom properties at the top of `style.css` —
 ## ✏️ Customization
 
 - **Your content** — update names, descriptions, project details, and the resume link directly in `index.html`
-- **Contact email** — replace `gobinathgobi08@gmail.com` and the `https://formspree.io/f/placeholder` action URL with your own Formspree endpoint
+- **Contact email** — the form uses a `mailto:` link pointing at `gobinathgobi08@gmail.com`. To change the recipient, update the `action` and the `mailto:` URL in the contact-form submit handler in `index.html`
 - **Project images** — swap the PNG files or update the `src` attributes in the projects section
 - **Resume link** — the "Resume" nav item currently points to a Google Drive PDF link
 
