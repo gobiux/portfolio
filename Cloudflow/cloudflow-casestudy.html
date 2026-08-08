@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Azentra — Case Study | Gobinath</title>
+    <title>CloudFlow — Case Study | Gobinath</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../style.css" />
     <style>
         .case-study {
             min-height: 100vh;
@@ -38,10 +38,9 @@
         }
         .case-study__image-wrapper {
             max-width: 100%;
-            margin: 0 auto 3rem;
-            border-radius: 24px;
+            margin: 0 auto 0;
             overflow: hidden;
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+            border-radius: 24px 24px 0 0;
         }
         .case-study__image {
             width: 100%;
@@ -49,8 +48,6 @@
             display: block;
         }
         .case-study__buttons {
-            position: relative;
-            z-index: 2;
             background: #ffffff;
             width: 100%;
             padding: 1.25rem 1.5rem;
@@ -59,7 +56,8 @@
             align-items: center;
             gap: 1rem;
             box-sizing: border-box;
-            transform: translateY(-30mm);
+            border-radius: 0 0 16px 16px;
+            margin-bottom: 3rem;
         }
         .btn--white {
             background: #6200EE;
@@ -94,7 +92,7 @@
 <body>
     <header class="header">
         <div class="header__container">
-            <a href="index.html" class="header__logo-minimal" aria-label="Home">
+            <a href="../index.html" class="header__logo-minimal" aria-label="Home">
                 <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12"
                     fill="var(--accent-blue)">
                     <circle cx="6" cy="6" r="5"></circle>
@@ -102,8 +100,8 @@
             </a>
             <nav class="header__nav">
                 <ul class="header__menu">
-                    <li><a href="index.html" class="header__link">Home</a></li>
-                    <li><a href="index.html#projects" class="header__link">Selected Work</a></li>
+                    <li><a href="../index.html" class="header__link">Home</a></li>
+                    <li><a href="../index.html#projects" class="header__link">Selected Work</a></li>
                 </ul>
             </nav>
         </div>
@@ -112,7 +110,7 @@
     <main>
         <section class="case-study" id="case-study">
             <div class="case-study__container">
-                <a href="index.html#projects" class="back-link">
+                <a href="../index.html#projects" class="back-link">
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="19" y1="12" x2="5" y2="12"></line>
                         <polyline points="12 19 5 12 12 5"></polyline>
@@ -120,14 +118,17 @@
                     Back to Projects
                 </a>
                 <div class="case-study__header">
-                    <h1 class="case-study__title">Azentra Case Study</h1>
-                    <p class="case-study__subtitle">Aura — Luxury Design Platform Deep Dive</p>
+                    <h1 class="case-study__title">CloudFlow Case Study</h1>
+                    <p class="case-study__subtitle">Quality Control Command Center Deep Dive</p>
                 </div>
                 <div class="case-study__image-wrapper">
-                    <img src="Azentra/CaseStudy.png" alt="Azentra Case Study - Aura Digital Platform" class="case-study__image" />
-                    <div class="case-study__buttons">
-                        <a href="https://www.figma.com/design/waTTjEvz5ltWxnICbzN6pi/Azentra?node-id=0-1&t=HrCxrRNRBaedApxI-1" target="_blank" rel="noopener noreferrer" class="btn btn--white">Figma Design</a>
-                        <a href="https://gobiux.github.io/Azentra/" target="_blank" rel="noopener noreferrer" class="btn btn--white">Development</a>
+                    <img src="cloudflow.png" alt="CloudFlow Case Study - Enterprise Workflow Automation" class="case-study__image" />
+                </div>
+                <div class="case-study__buttons" style="flex-direction:column; align-items:flex-start;">
+                    <h2 style="color:#333333; font-size:1.3rem; font-weight:700; margin:0 0 1.25rem 0;">High Fidelity Design</h2>
+                    <div style="display:flex; gap:1rem; width:100%; justify-content:center;">
+                        <a href="https://www.figma.com/design/a6uQPbKJMRF0K72MnXHR1d/Cloudflow?node-id=0-1&t=uNGEHsu3v6BrnfL3-1" target="_blank" rel="noopener noreferrer" class="btn btn--white">Figma Design</a>
+                        <a href="https://gobiux.github.io/Cloudflow/" target="_blank" rel="noopener noreferrer" class="btn btn--white">Development</a>
                     </div>
                 </div>
             </div>

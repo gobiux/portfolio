@@ -10,7 +10,7 @@ The site showcases core design capabilities, two selected projects, the designer
 - **Hero section** with giant typographic name, borderless portrait art, and an "Available to Work" status badge
 - **Expertise section** — three capability cards (UI/UX Architecture, Enterprise & SaaS Systems, AI Workflows & Prototyping) with custom inline SVG icons
 - **Selected Projects** — full-width project cards for the **Azentra** license management platform and the **Apex** digital luxury wallet
-- **Case study page** — a dedicated deep-dive page for the Azentra project (`azentra-casestudy.html`)
+- **Case study page** — a dedicated deep-dive page for the Azentra project (`Azentra/azentra-casestudy.html`)
 - **About section** — design philosophy, UI/UX process, design-to-engineering execution, experience metrics, and client logos (Schawk, Nestlé, Danone)
 - **Contact section** — direct email link plus a message form that opens your email client with the message pre-filled (`mailto:`)
 - **Interactive extras** — mouse-tracking crosshair lines and real-time scrollspy powered by vanilla JavaScript
@@ -30,12 +30,15 @@ The site showcases core design capabilities, two selected projects, the designer
 Main-Web/
 ├── index.html              # Main single-page portfolio
 ├── style.css               # All shared styles + design tokens
-├── azentra-casestudy.html  # Dedicated Azentra case study page
 ├── gobin_portrait.png      # Hero portrait art
-├── Pro1_MC.png             # Azentra project mockup
-├── project_two.png         # Apex project mockup
 ├── Azentra/
-│   └── CaseStudy.png       # Case study image asset
+│   ├── azentra-casestudy.html  # Dedicated Azentra case study page
+│   ├── CaseStudy.png           # Case study image asset
+│   └── Pro1_MC.png             # Azentra project mockup
+├── Cloudflow/
+│   ├── cloudflow-casestudy.html # CloudFlow case study page
+│   ├── cloudflow.png            # CloudFlow full case study poster
+│   └── Cloudflow thumbnail.png  # CloudFlow project card thumbnail
 └── Backup/                 # Older snapshot of index.html + style.css
 ```
 
