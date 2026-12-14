@@ -740,6 +740,10 @@ section {
     z-index: 3;
 }
 
+.projects__item:nth-child(4) {
+    z-index: 4;
+}
+
 /* Product Card Grid */
 .projects__card-inner {
     display: grid;
